@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script src="/srv/www/htdocs/Atharva_Kasar/tailwindcss.js"></script>
+</head>
+<body>
+    <script>
+        const list = document.createElement("ul");
+        list.className = "space-y-4";
+
+        for (let i = 1; i <= 3; i++){
+            const item = document.createElement("li");
+
+            item.textContent = "Item" + i;
+            item.className = "bg-gray-200 p-2";
+            list.appendChild(item);
+           
+        }
+        document.body.appendChild(list);
+    </script>
+</body>
+</html>

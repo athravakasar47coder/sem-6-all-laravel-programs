@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q6 Hover Image Card</title>
+    
+    <script src="/srv/www/htdocs/Atharva_Kasar/Tailwind_CSS/tailwindcss.js"></script>
+</head>
+<body class="p-6 bg-gray-100">
+
+<div class="group relative w-72 overflow-hidden rounded-lg">
+    <img src="/SetC/Hello.png" alt="Sample image"
+        class="h-48 w-full object-cover transition duration-300
+        group-hover:blur-sm">
+
+    <div class="absolute inset-0 flex items-center justify-center
+        bg-black/30 text-white opacity-0 transition duration-300
+        group-hover:opacity-100">
+        <h2 class="text-xl font-bold">Featured Image</h2>
+    </div>
+</div>
+
+</body>
+</html>

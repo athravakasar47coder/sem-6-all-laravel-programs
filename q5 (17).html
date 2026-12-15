@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q5 Price Toggle</title>
+    
+    <script src="/srv/www/htdocs/Atharva_Kasar/Tailwind_CSS/tailwindcss.js"></script>
+</head>
+<body class="p-6 bg-gray-100">
+
+<div class="flex items-center gap-3">
+    <span>Monthly</span>
+
+    <button onclick="togglePrice()"
+        class="w-16 h-8 rounded-full bg-gray-400 p-1"
+        aria-label="Switch price">
+        <span id="slider" class="block w-6 h-6 rounded-full bg-white
+            transition-transform duration-300"></span>
+    </button>
+
+    <span>Yearly</span>
+</div>
+
+<p id="price" class="mt-4 text-2xl">₹500 / Month</p>
+
+<script>
+function togglePrice() {
+    const slider = document.getElementById("slider");
+    const price = document.getElementById("price");
+
+    slider.classList.toggle("translate-x-8");
+
+    if (slider.classList.contains("translate-x-8")) {
+        price.textContent = "₹5000 / Year";
+    } else {
+        price.textContent = "₹500 / Month";
+    }
+}
+</script>
+
+</body>
+</html>
